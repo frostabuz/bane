@@ -1,0 +1,26 @@
+{
+  "name": "bane",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Terminal malware scanner with an animated mascot. Exact SHA-256 matches only.",
+  "keywords": ["antivirus", "malware-scanner", "cli", "malwarebazaar", "sha256"],
+  "homepage": "https://github.com/frostabuz/bane#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frostabuz/bane.git"
+  },
+  "bugs": {
+    "url": "https://github.com/frostabuz/bane/issues"
+  },
+  "license": "MIT",
+  "author": "frostabuz",
+  "bin": {
+    "bane": "bane.js"
+  },
+  "scripts": {
+    "start": "node bane.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

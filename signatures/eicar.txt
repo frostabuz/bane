@@ -1,0 +1,2 @@
+# One SHA-256 per line, optional label after a space. Extra lists go in their own .txt files.
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f EICAR test file (harmless antivirus test)

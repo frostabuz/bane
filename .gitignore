@@ -1,0 +1,9 @@
+auth-key.txt
+quarantine/
+signatures/*.bin
+node_modules/
+*.log
+Thumbs.db
+desktop.ini
+publish.cmd
+release/
